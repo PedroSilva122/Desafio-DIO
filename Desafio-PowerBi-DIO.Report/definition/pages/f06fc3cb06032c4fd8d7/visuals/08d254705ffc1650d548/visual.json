@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "08d254705ffc1650d548",
+  "position": {
+    "x": 872,
+    "y": 484.70103092783484,
+    "z": 21000,
+    "height": 219.29896907216516,
+    "width": 376,
+    "tabOrder": 20000
+  },
+  "visualGroup": {
+    "displayName": "Sales X Country",
+    "groupMode": "ScaleMode"
+  }
+}

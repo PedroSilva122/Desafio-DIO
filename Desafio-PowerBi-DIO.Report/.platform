@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Desafio-PowerBi-DIO"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "659f4d12-d8b1-496d-ae3a-e8bec832ac70"
+  }
+}
